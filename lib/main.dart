@@ -29,7 +29,9 @@ class MainApp extends StatelessWidget {
                     
                     children: [
                       Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
+                          
                           Text("Bombombini Gusini"),
                           Text("From Italy"),
                         ],
@@ -49,11 +51,30 @@ class MainApp extends StatelessWidget {
                 height: 40,
               ),
               Row(
+                
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                Icon(Icons.call, color: const Color.fromARGB(255, 0, 151, 238)),
-                Icon(Icons.route, color: const Color.fromARGB(255, 0, 151, 238)),
-                Icon(Icons.share, color: const Color.fromARGB(255, 0, 151, 238)),
+                  Column(
+                        children: [
+                          
+                          Icon(Icons.call, color: const Color.fromARGB(255, 0, 151, 238)),
+                Text( "Call",style: TextStyle(color: const Color.fromARGB(255, 0, 151, 238)),),
+                        ],
+                      ),
+                
+                  Column(
+                        children: [
+                          Icon(Icons.route, color: const Color.fromARGB(255, 0, 151, 238)),
+                Text( "Route",style: TextStyle(color: const Color.fromARGB(255, 0, 151, 238)),),
+                        ],
+                  ),
+                
+                  Column(
+                        children: [
+                          Icon(Icons.share, color: const Color.fromARGB(255, 0, 151, 238)),
+                Text( "Share",style: TextStyle(color: const Color.fromARGB(255, 0, 151, 238)),),
+                        ],
+                  ),
               ],
               ),
               SizedBox(
@@ -61,7 +82,7 @@ class MainApp extends StatelessWidget {
               ),
               Container(
                 padding: EdgeInsets.all(20),
-                child: Text("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec auctor, nisl eget ultricies lacinia, nunc nisl aliquam nisl, eget aliquam nunc nisl eget nunc. Donec auctor, nisl eget ultricies lacinia, nunc nisl aliquam nisl, eget aliquam nunc nisl eget nunc."),
+                child: Text("bombombini gusini is a small, round, and colorful creature that is native to the lush forests of Italy. It has a soft and fluffy body covered in vibrant fur, with large, expressive eyes that sparkle with curiosity. The bombombini gusini is known for its playful nature and its ability to emit a gentle humming sound when it is happy. It feeds on nectar from flowers and is often found fluttering around gardens and meadows, bringing joy to those who encounter it."),
               )
             ],
           ),
